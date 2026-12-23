@@ -1,0 +1,9 @@
+HALLCARE WEB LINK (laptop and iPhone)
+These five files are safe to put on a public GitHub page. They do NOT contain your access code.
+Do NOT upload Code.gs to GitHub.
+
+1. On GitHub, make a NEW public repository named hallcare-web.
+2. Add file > Upload files. Drag in ALL five files (index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png). Commit changes.
+3. Settings > Pages > Deploy from branch > main > / (root) > Save. After 1-2 minutes your link appears there.
+4. Open the link > More > Settings. Paste the Sheet link, type your own personal code, Save settings.
+5. iPhone: Safari > Share > Add to Home Screen. Laptop Chrome: menu > Cast, save and share > Install page as app.
